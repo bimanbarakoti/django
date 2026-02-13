@@ -1,0 +1,16 @@
+{% extends 'temp/index.html' %}
+{% load static %}
+{% block title %}About Us{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'temp/css/about.css' %}">
+{% endblock %}
+{% block content %}   
+<div class="about-container">
+<h1>{{ title }}</h1>
+    <p>{{ message }}</p>
+    <p>{{ description }}</p>
+    
+
+</div>
+{% endblock %}
+

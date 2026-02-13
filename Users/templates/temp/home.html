@@ -1,0 +1,16 @@
+{% extends 'temp/index.html' %}
+{% load static %}
+{% block title %}Home Page{% endblock %}
+{% block extra_css %}
+    <link rel="stylesheet" type="text/css" href="{% static 'temp/css/home.css' %}">
+{% endblock %}
+{% block content %} 
+<div class="home-hero">   
+    <h1>{{ title }}</h1>
+    <p>{{ message }}</p>
+</div>
+<div class="buttons">
+    <a href="{% url 'student-list' %}" class="btn">View Student List</a>
+    <a href="{% url 'student-entry' %}" class="btn btn-primary">Add New Student</a>
+</div>
+{% endblock %}

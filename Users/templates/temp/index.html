@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}My Django Site{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'temp/css/styles.css' %}">
+     <link rel="stylesheet" href="{% static 'temp/css/navbar.css' %}">
+     {% block extra_css %}
+     {% endblock %}
+
+
+</head>
+<body>
+    {% include 'temp/nav.html' %}
+    <div class="container">
+        {% block content %}
+        
+        {% endblock %}
+    </div>
+    
+    
+    <footer>
+    <p>&copy; 2024 My Django Site. All rights reserved.</p>
+    </footer>
+</body>
+</html>
